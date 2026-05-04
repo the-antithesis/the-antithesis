@@ -1,5 +1,5 @@
 ## Welcome!
-The Antithesis is a VEX V5RC robotics team for the Pickens County Career and Technology Center. Visit our GitHub pages site [here](the-antithesis.github.io).
+The Antithesis is a VEX V5RC robotics team for the Pickens County Career and Technology Center. Visit our GitHub Pages site [here](the-antithesis.github.io).
 
 <!--
 **the-antithesis/the-antithesis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
